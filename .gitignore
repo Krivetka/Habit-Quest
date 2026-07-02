@@ -1,0 +1,36 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+/local.properties
+local.properties
+/.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+build/
+/build
+/captures
+.externalNativeBuild/
+.cxx/
+
+# APK / bundles
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystores — никогда не коммитить
+*.keystore
+*.jks
+keystore.properties
+
+# Логи и системные файлы
+*.log
+Thumbs.db
+
+# Прочее
+.kotlin/

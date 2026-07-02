@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="12dp">
+
+    <TextView
+        android:id="@+id/achievementEmoji"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_habit_emoji"
+        android:gravity="center"
+        android:text="🏆"
+        android:textSize="22sp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/achievementTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Первый шаг"
+            android:textAppearance="?attr/textAppearanceSubtitle1"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/achievementDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Отметьте выполнение впервые"
+            android:textAppearance="?attr/textAppearanceCaption" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/achievementStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✓"
+        android:textColor="@color/brand_primary"
+        android:textSize="20sp" />
+</LinearLayout>

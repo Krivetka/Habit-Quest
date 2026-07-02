@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_primary">#5E35B1</color>
+    <color name="brand_primary_dark">#4527A0</color>
+    <color name="brand_accent">#FFB300</color>
+    <color name="brand_surface">#FAFAFA</color>
+    <color name="brand_surface_dark">#1B1B21</color>
+    <color name="brand_on_surface">#1A1A1F</color>
+    <color name="brand_on_surface_dark">#EDEDED</color>
+    <color name="brand_muted">#6E6E7A</color>
+    <color name="brand_muted_dark">#B5B5C0</color>
+    <color name="brand_hero_grad_start">#7C4DFF</color>
+    <color name="brand_hero_grad_end">#26A69A</color>
+    <color name="brand_hero_grad_start_dark">#4527A0</color>
+    <color name="brand_hero_grad_end_dark">#004D40</color>
+    <color name="brand_progress_bg">#332E7A</color>
+    <color name="brand_progress_bg_dark">#181A2C</color>
+    <color name="daily_chip">#4CAF50</color>
+    <color name="weekly_chip">#FF9800</color>
+    <color name="difficulty_easy">#66BB6A</color>
+    <color name="difficulty_medium">#FFA726</color>
+    <color name="difficulty_hard">#EF5350</color>
+</resources>

@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Habit Quest</string>
+
+    <!-- Titles -->
+    <string name="title_list">Habit Quest</string>
+    <string name="title_new_habit">Новая привычка</string>
+    <string name="title_edit_habit">Редактирование</string>
+    <string name="title_character">Персонаж</string>
+
+    <!-- Menu -->
+    <string name="menu_toggle_view">Переключить вид</string>
+    <string name="menu_character">Персонаж</string>
+    <string name="menu_edit">Редактировать</string>
+    <string name="menu_delete">Удалить</string>
+
+    <!-- List -->
+    <string name="banner_level">Уровень %1$d</string>
+    <string name="banner_xp">%1$d / %2$d XP</string>
+    <string name="banner_completions">Выполнено: %1$d</string>
+    <string name="fab_add_content">Добавить привычку</string>
+    <string name="empty_list_title">Пока пусто</string>
+    <string name="empty_list_subtitle">Нажмите «+» чтобы создать первую привычку</string>
+
+    <!-- Chip / type labels -->
+    <string name="type_daily">Ежедневная</string>
+    <string name="type_weekly">Еженедельная</string>
+    <string name="difficulty_easy">Легко</string>
+    <string name="difficulty_medium">Средне</string>
+    <string name="difficulty_hard">Сложно</string>
+
+    <!-- Detail -->
+    <string name="label_type">Тип</string>
+    <string name="label_difficulty">Сложность</string>
+    <string name="label_description">Описание</string>
+    <string name="label_reminder">Напоминание</string>
+    <string name="label_reminder_none">не задано</string>
+    <string name="label_target_per_week">Цель в неделю</string>
+    <string name="label_target_per_week_value">%1$d раз</string>
+    <string name="label_current_streak">Стрик</string>
+    <string name="label_current_streak_value">%1$d дн.</string>
+    <string name="label_best_streak">Рекорд стрика</string>
+    <string name="label_best_streak_value">%1$d дн.</string>
+    <string name="label_completions_total">Всего выполнено</string>
+    <string name="label_completions_week">За неделю</string>
+    <string name="action_complete">Выполнить</string>
+    <string name="snack_awarded">+%1$d XP · стрик %2$d</string>
+    <string name="snack_level_up">Уровень %1$d! Новый рекорд!</string>
+    <string name="dialog_delete_title">Удалить привычку?</string>
+    <string name="dialog_delete_msg">Это действие нельзя отменить. Все отметки выполнения также будут удалены.</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_save">Сохранить</string>
+
+    <!-- Edit -->
+    <string name="hint_title">Название</string>
+    <string name="hint_description">Описание (необязательно)</string>
+    <string name="section_type">Тип (нельзя изменить после создания)</string>
+    <string name="section_difficulty">Сложность</string>
+    <string name="section_color">Цвет</string>
+    <string name="section_emoji">Иконка</string>
+    <string name="section_daily_reminder">Напоминание</string>
+    <string name="section_weekly_target">Раз в неделю</string>
+    <string name="checkbox_reminder_enabled">Напоминать в:</string>
+    <string name="error_title_empty">Введите название</string>
+
+    <!-- Character -->
+    <string name="character_level">Уровень %1$d</string>
+    <string name="character_xp_progress">До следующего уровня: %1$d XP</string>
+    <string name="character_total_completions">Всего выполнений: %1$d</string>
+    <string name="character_habits_count">Привычек: %1$d</string>
+    <string name="achievements">Ачивки</string>
+    <string name="achievement_locked">Заблокировано</string>
+</resources>
